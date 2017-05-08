@@ -1,1 +1,0 @@
-This serves to record all changes regarding Trending Automation
