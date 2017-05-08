@@ -1,1 +1,1 @@
-Welcome to the Test wiki!
+This serves to record all changes regarding Trending Automation
